@@ -37,7 +37,7 @@ nav .scroll a.cta{background:var(--car);color:#fff;margin-left:6px}
 </style>
 <nav><div class="wrap">
 <a class="logo" href="#home" aria-label="ZR Monir and Co. home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0b4f8a"/><path d="M10 28h20M13 24V17M20 24V12M27 24v-9" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="27" cy="11" r="3" fill="#ff5c63"/></svg><span><b>ZR Monir &amp; Co.</b><small>Accounting · Tax · Finance</small></span></a>
-<div class="scroll"><a href="#services">Services</a><a href="#tax">Tax calculator</a><a href="#ask">Ask AI</a><a href="#study">Study</a><a href="#academy">Video academy</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a class="cta" href="#contact">Free consultation</a></div>
+<div class="scroll"><a href="#services">Services</a><a href="#tax">Tax calculator</a><a href="#ask">Ask AI</a><a href="#study">Study</a><a href="#academy">Video academy</a><a href="#portfolio">Portfolio</a><a href="#gallery">Gallery</a><a href="#about">About</a><a class="cta" href="#contact">Free consultation</a></div>
 </div></nav>
 
 <style>
@@ -323,6 +323,38 @@ footer{background:#0b1d33;color:#b9c8da;padding:44px 0 26px;font-size:14.5px}foo
 @media(max-width:760px){footer .wrap{grid-template-columns:1fr 1fr}}
 </style>
 <style>
+.gal{background:var(--bg)}.gtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:36px;align-items:center;margin-bottom:34px}
+.vid{border-radius:20px;overflow:hidden;background:#000;aspect-ratio:478/850;max-height:560px;box-shadow:0 24px 50px -28px rgba(0,0,0,.6)}.vid video{width:100%;height:100%;display:block;object-fit:cover}
+.hon{display:grid;gap:12px;margin-top:18px}.hon div{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:var(--soft)}.hon b{display:block}.hon small{color:var(--mute)}
+.hon i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--car);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700}
+.gf{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.gf button{min-height:40px;font-size:14px;background:transparent;color:var(--ink);border-color:var(--line)}.gf button[aria-pressed=true]{background:var(--pru);border-color:var(--pru);color:#fff}
+.gg{columns:3 280px;column-gap:14px}.gg button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;border-radius:14px;overflow:hidden;background:var(--soft);position:relative;break-inside:avoid;height:auto;cursor:zoom-in}
+.gg img{width:100%;height:auto;display:block;transition:transform .4s}.gg button:hover img{transform:scale(1.04)}
+.gg span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font:400 13.5px/1.35 Literata,serif;text-align:left}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(5,10,18,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}.lb.on{display:flex}
+.lb img{max-width:min(1100px,100%);max-height:78vh;border-radius:10px;object-fit:contain}.lb p{color:#e6edf5;margin:14px 0 0;text-align:center;max-width:70ch}
+.lb .x,.lb .pv,.lb .nx{position:absolute;background:rgba(255,255,255,.14);border:0;width:48px;padding:0;border-radius:50%;font-size:22px}.lb .x{top:16px;right:16px}.lb .pv{left:16px;top:50%}.lb .nx{right:16px;top:50%}
+@media(max-width:760px){.gtop{grid-template-columns:1fr}.vid{max-width:320px;margin:auto}}
+</style>
+<section class="gal" id="gallery"><div class="wrap">
+<div class="gtop"><div>
+<div class="kick">Gallery &amp; recognition</div><h2>Speaking, training and honours</h2>
+<p class="lead">Sessions delivered for fellow cost and management accountants, and recognition received along the way.</p>
+<div class="hon">
+<div><i>1</i><p style="margin:0"><b>Resource Person, "Data Analysis with AI: From Data to Insights"</b><small>ICMAB Dhaka Branch Council · 11 August 2026</small></p></div>
+<div><i>2</i><p style="margin:0"><b>Honoured for achieving the CMA degree</b><small>Association of Rajshahi University BBA Accounting (1st Batch), ARUBA · 26 August 2022</small></p></div>
+<div><i>3</i><p style="margin:0"><b>Award from the National Council of ICMAB</b><small>The Institute of Cost and Management Accountants of Bangladesh</small></p></div>
+<div><i>4</i><p style="margin:0"><b>Award from Rehab Bangladesh, Savar</b><small>Recognition received in Savar</small></p></div>
+<div><i>5</i><p style="margin:0"><b>Committee leadership, ICMAB Dhaka Branch Council</b><small>"Meet the Captains of DBC Committee" · 14 May 2026</small></p></div>
+</div></div>
+<div><div class="vid"><video controls preload="none" playsinline poster="gallery/ai-training-poster.jpg"><source src="gallery/ai-training.mp4" type="video/mp4"></video></div><p class="note" style="text-align:center;margin-top:8px">From an AI training session for accountants</p></div>
+</div>
+<div class="gf" id="gf"></div>
+<div class="gg" id="gg"></div>
+</div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" id="lbx" aria-label="Close">✕</button><button class="pv" id="lbp" aria-label="Previous photo">‹</button><img id="lbi" alt=""><p id="lbc"></p><button class="nx" id="lbn" aria-label="Next photo">›</button></div>
+<script>window.GAL=[{"i": 1, "c": "event", "t": "Attending a CMA programme"}, {"i": 2, "c": "award", "t": "Receiving an award from a council leader"}, {"i": 3, "c": "award", "t": "Award from the National Council of ICMAB"}, {"i": 4, "c": "award", "t": "Award received from Rehab Bangladesh, Savar"}, {"i": 5, "c": "award", "t": "Honoured by ARUBA for achieving the CMA degree, 26 August 2022"}, {"i": 6, "c": "award", "t": "ARUBA plaque: Association of Rajshahi University BBA Accounting (1st Batch)"}, {"i": 7, "c": "award", "t": "Award received from Rehab Bangladesh, Savar"}, {"i": 8, "c": "event", "t": "Celebrating with colleagues"}, {"i": 9, "c": "training", "t": "Gift token from ICMAB Dhaka Branch Council for an AI training session"}, {"i": 10, "c": "training", "t": "Training on AI for CMA professionals at ICMAB Dhaka Branch Council"}, {"i": 11, "c": "training", "t": "Session on Claude AI for accounting"}, {"i": 12, "c": "training", "t": "Speaking on AI, data analytics and freelancing for accountants"}, {"i": 13, "c": "event", "t": "Committee leaders' programme at ICMAB Dhaka Branch Council"}, {"i": 14, "c": "award", "t": "Resource Person, 'Data Analysis with AI: From Data to Insights', ICMAB DBC, 11 August 2026"}, {"i": 15, "c": "event", "t": "Meet the Captains of DBC Committee, 14 May 2026"}, {"i": 16, "c": "training", "t": "Training on AI for accounts and costing"}];</script>
+<style>
 .cred{padding-top:0}.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:36px;margin-top:10px}
 .tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}.tl li{position:relative;padding:0 0 22px 22px}.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--car)}
 .tl b{display:block;font-size:17px}.tl span{color:var(--mute);font-size:15px}
@@ -375,7 +407,7 @@ footer{background:#0b1d33;color:#b9c8da;padding:44px 0 26px;font-size:14.5px}foo
 <div><b>ZR Monir &amp; Co.</b>Accounting, tax and finance for businesses in Bangladesh and abroad. Dhaka, Bangladesh · remote worldwide.</div>
 <div><b>Services</b><a href="#services">Bookkeeping</a><a href="#services">Tax &amp; VAT</a><a href="#services">Reporting &amp; BI</a><a href="#services">Fractional CFO</a></div>
 <div><b>Free tools</b><a href="#tax">Tax calculator</a><a href="#ask">Ask AI</a><a href="#study">CMA &amp; CA study</a><a href="#academy">Video academy</a></div>
-<div><b>Company</b><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div>
+<div><b>Company</b><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div>
 <div class="fb"><span>© ZR Monir &amp; Co.</span><span>Tax figures follow the Finance Act 2026. Estimates only; not professional advice.</span></div>
 </div></footer>
 
@@ -554,6 +586,16 @@ const msg=()=>`Hello ZR Monir & Co.,\nName: ${$("cName").value}\nContact: ${$("c
 $("cForm").addEventListener("submit",e=>{e.preventDefault();openWa(msg());const d=$("cDone");d.hidden=false;d.textContent="WhatsApp should open with your message ready to send. If it didn't, tap Copy message and send it to "+CONTACT.waShow+" or "+CONTACT.email+"."});
 $("cCopy").onclick=async()=>{const d=$("cDone");d.hidden=false;try{await navigator.clipboard.writeText(msg());d.textContent="Message copied. Paste it into WhatsApp or email."}catch(e){d.textContent="Couldn't copy automatically. Please select and copy your message."}};
 
+/* gallery */
+{const G=window.GAL||[],L={all:"All",award:"Awards",training:"Training & speaking",event:"Events"};let f="all",cur=[],k=0;
+const draw=()=>{cur=G.filter(g=>f=="all"||g.c==f);$("gf").innerHTML=Object.entries(L).map(([v,t])=>`<button type="button" data-f="${v}" aria-pressed="${v==f}">${t}</button>`).join("");$("gg").innerHTML=cur.map((g,j)=>`<button type="button" data-j="${j}" aria-label="${esc(g.t)}"><img loading="lazy" src="gallery/t${String(g.i).padStart(2,"0")}.jpg" alt="${esc(g.t)}"><span>${esc(g.t)}</span></button>`).join("")};
+const show=j=>{k=(j+cur.length)%cur.length;const g=cur[k];$("lbi").src="gallery/g"+String(g.i).padStart(2,"0")+".jpg";$("lbi").alt=g.t;$("lbc").textContent=g.t;$("lb").classList.add("on")};
+$("gf").onclick=e=>{const b=e.target.closest("button");if(b){f=b.dataset.f;draw()}};
+$("gg").onclick=e=>{const b=e.target.closest("button");if(b)show(+b.dataset.j)};
+$("lbx").onclick=()=>$("lb").classList.remove("on");$("lbp").onclick=()=>show(k-1);$("lbn").onclick=()=>show(k+1);
+$("lb").onclick=e=>{if(e.target.id=="lb")$("lb").classList.remove("on")};
+addEventListener("keydown",e=>{if(!$("lb").classList.contains("on"))return;if(e.key=="Escape")$("lb").classList.remove("on");if(e.key=="ArrowLeft")show(k-1);if(e.key=="ArrowRight")show(k+1)});
+draw()}
 /* reveal on scroll */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
